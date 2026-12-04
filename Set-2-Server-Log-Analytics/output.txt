@@ -7,7 +7,17 @@ Error count by hour:
 09: 2
 10: 3
 11: 10
-First error records: 10
+First 10 errors:
+   08 | orders | order lookup failed
+   08 | payments | gateway timeout
+   09 | orders | database unavailable
+   09 | payments | retry exhausted
+   10 | catalog | search index lag
+   10 | auth | permission denied
+   10 | orders | stock check failed
+   11 | payments | settlement delayed
+   11 | auth | session expired
+   11 | orders | checkout failed
 Average error response time by service:
 auth: 320.0 ms
 catalog: 390.0 ms
@@ -17,5 +27,5 @@ Maximum response time (reduce): 940 ms
 Maximum response time (max): 940 ms
 
 100,000-LINE PROCESSING COMPARISON
-Comprehension: 0.0784s | peak memory 2.8 KiB | error hours 24
-Explicit loop: 0.0073s | peak memory 1.8 KiB | error hours 24
+Comprehension: 0.0795s | peak memory 2.8 KiB | error hours 24
+Explicit loop: 0.0071s | peak memory 1.8 KiB | error hours 24
