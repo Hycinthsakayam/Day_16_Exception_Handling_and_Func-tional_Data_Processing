@@ -71,6 +71,14 @@ def average_basket(rows):
     order_totals = [sum(values) for values in baskets.values()]
     return mean(order_totals) if order_totals else 0.0
 
+def sql_style_category_revenue(rows):
+    """Mirror SQL GROUP BY using a separately sorted/grouped Python pass."""
+    result = {}
+    ordered = sorted(rows, key=lambda row: row["category"])
+    for category, category_rows in groupby(ordered, key=lambda row: row["category"]):
+        result[category] = sum(row["revenue"] for row in category_rows)
+    return result
+
 def nested_region_city_counts(rows):
     result = {}
     for row in rows:
@@ -112,8 +120,8 @@ if __name__ == "__main__":
     grouped = grouped_region_city_counts(sales)
     print("Nested grouping matches loop grouping:", grouped == nested_region_city_counts(sales))
 
-    # SQL-equivalent aggregate: GROUP BY category over accepted rows only.
-    sql_result = revenue_by_category(sales)
+    # Compare two independent implementations of the same GROUP BY aggregate.
+    sql_result = sql_style_category_revenue(sales)
     python_result = revenue_by_category(sales)
     print("\nPYTHON VS SQL RECONCILIATION (same accepted rows)")
     print("Category | Python total | SQL-equivalent total | Difference")
