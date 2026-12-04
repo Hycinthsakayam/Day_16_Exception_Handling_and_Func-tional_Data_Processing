@@ -1,0 +1,24 @@
+2026-10-14T08:01:12|INFO|auth|120|login accepted
+2026-10-14T08:02:20|ERROR|orders|450|order lookup failed
+2026-10-14T08:05:42|ERROR|payments|820|gateway timeout
+2026-10-14T08:11:03|WARN|auth|210|slow token check
+2026-10-14T09:00:00|ERROR|orders|610|database unavailable
+2026-10-14T09:04:18|INFO|catalog|95|cache hit
+bad log line without separators
+2026-10-14T09:15:30|ERROR|payments|940|retry exhausted
+2026-10-14T10:01:01|INFO|orders|160|order created
+2026-10-14T10:03:14|ERROR|catalog|330|search index lag
+2026-10-14T10:09:55|ERROR|auth|275|permission denied
+2026-10-14T10:14:07|ERROR|orders|510|stock check failed
+2026-10-14T10:19:22|WARN|payments|180|slow response
+2026-10-14T11:00:00|ERROR|payments|700|settlement delayed
+2026-10-14T11:05:00|INFO|catalog|80|item viewed
+2026-10-14T11:09:00|ERROR|auth|390|session expired
+2026-10-14T11:15:00|ERROR|orders|560|checkout failed
+2026-10-14T11:20:00|ERROR|catalog|410|product data missing
+2026-10-14T11:25:00|ERROR|payments|670|bank response missing
+2026-10-14T11:30:00|ERROR|orders|505|invoice generation failed
+2026-10-14T11:35:00|ERROR|auth|295|refresh token failed
+2026-10-14T11:40:00|ERROR|catalog|430|category unavailable
+2026-10-14T11:45:00|ERROR|payments|735|refund request failed
+2026-10-14T11:50:00|ERROR|orders|585|address validation failed
