@@ -1,0 +1,31 @@
+DataQualityError on CSV row 12: missing price; skipped
+
+SALES ANALYTICS REPORT
+Valid rows: 11 | Rejected rows: 1
+1. Revenue by category:
+   Books: Rs.1800.00
+   Electronics: Rs.5200.00
+   Furniture: Rs.4100.00
+2. Top customers:
+   Charan: Rs.3000.00
+   Divya: Rs.2800.00
+   Asha: Rs.2200.00
+3. High-value rows (>= Rs.1000): 6 | Low-value rows: 5
+4. Month-wise sales:
+   2026-01: Rs.2300.00
+   2026-02: Rs.3600.00
+   2026-03: Rs.5200.00
+5. Repeat customers: Asha, Bala, Charan, Divya
+6. Average basket value: Rs.1009.09
+
+REGION -> CITY -> ORDER COUNT
+South: {'Chennai': 4, 'Coimbatore': 2}
+West: {'Mumbai': 2, 'Pune': 3}
+Nested grouping matches loop grouping: True
+
+PYTHON VS SQL RECONCILIATION (same accepted rows)
+Category | Python total | SQL-equivalent total | Difference
+Books | 1800.00 | 1800.00 | 0.00
+Electronics | 5200.00 | 5200.00 | 0.00
+Furniture | 4100.00 | 4100.00 | 0.00
+Differences: None
