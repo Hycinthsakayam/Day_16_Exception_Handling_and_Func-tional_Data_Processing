@@ -1,0 +1,13 @@
+order_id,customer,category,region,city,order_date,price,quantity
+O1001,Asha,Electronics,South,Chennai,2026-01-05,500,2
+O1002,Bala,Furniture,South,Chennai,2026-01-08,800,1
+O1003,Asha,Books,South,Coimbatore,2026-01-12,250,2
+O1004,Charan,Electronics,West,Mumbai,2026-02-02,1200,1
+O1005,Bala,Books,South,Chennai,2026-02-10,300,3
+O1006,Divya,Furniture,West,Pune,2026-02-15,1500,1
+O1007,Asha,Electronics,South,Chennai,2026-03-01,700,1
+O1008,Eshan,Books,West,Mumbai,2026-03-05,200,2
+O1009,Charan,Furniture,West,Pune,2026-03-09,900,2
+O1010,Farah,Electronics,South,Coimbatore,2026-03-12,1000,1
+O1011,Gokul,Books,South,Chennai,2026-03-18,,4
+O1012,Divya,Electronics,West,Pune,2026-03-20,650,2
