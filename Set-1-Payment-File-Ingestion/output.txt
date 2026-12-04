@@ -1,11 +1,11 @@
 PAYMENT FILE INGESTION REPORT
-Accepted rows: 5
+Accepted rows: 195
 Failed rows: 5
 InvalidAmountError: 3
 ReconciliationError: 1
 ValidationError: 1
 Total amount by payment mode:
-CARD: Rs.1200.50
-NEFT: Rs.2800.00
-UPI: Rs.1850.00
+CARD: Rs.64855.50
+NEFT: Rs.66984.00
+UPI: Rs.64676.00
 Audit file closed: True
