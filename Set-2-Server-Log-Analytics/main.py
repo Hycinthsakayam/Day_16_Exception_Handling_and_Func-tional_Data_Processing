@@ -64,7 +64,9 @@ if __name__ == "__main__":
     for hour, group in groupby(sorted_errors, key=lambda r: r["hour"]):
         print(f"{hour}: {sum(1 for _ in group)}")
     first_ten = list(islice(chain(sorted_errors, ()), 10))
-    print("First error records:", len(first_ten))
+    print("First 10 errors:")
+    for item in first_ten:
+        print(f"   {item['hour']} | {item['service']} | {item['message']}")
     by_service = defaultdict(list)
     for record in records:
         if record["level"] == "ERROR":
