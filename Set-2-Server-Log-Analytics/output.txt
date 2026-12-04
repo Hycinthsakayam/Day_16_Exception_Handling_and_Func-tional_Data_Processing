@@ -1,0 +1,21 @@
+Malformed line 7: expected 5 pipe-separated fields
+
+SERVER LOG SUMMARY
+Valid records: 23
+Error count by hour:
+08: 2
+09: 2
+10: 3
+11: 10
+First error records: 10
+Average error response time by service:
+auth: 320.0 ms
+catalog: 390.0 ms
+orders: 536.7 ms
+payments: 773.0 ms
+Maximum response time (reduce): 940 ms
+Maximum response time (max): 940 ms
+
+100,000-LINE PROCESSING COMPARISON
+Comprehension: 0.0784s | peak memory 2.8 KiB | error hours 24
+Explicit loop: 0.0073s | peak memory 1.8 KiB | error hours 24
